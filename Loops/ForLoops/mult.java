@@ -1,7 +1,7 @@
 package Loops.ForLoops;
 
 // usnig operator to multiply and  make that multiply in table format
-public class mult
+public class Mult
 {
     public static void main(String[] args)
     {

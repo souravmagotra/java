@@ -1,9 +1,9 @@
-package Loops.ForLoops.whileloop;
+package Loops.whileloop;
 
 import java.util.Scanner;
 
 // keep asking until the specific value we got
-public class keepAsking
+public class KeepAsking
 {
     public static void main(String[] args)
     {

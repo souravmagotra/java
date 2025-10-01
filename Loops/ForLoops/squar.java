@@ -1,6 +1,6 @@
 package Loops.ForLoops;
 // to find the squar root of number
-public class squar {
+public class Squar {
     public static void main(String[] args) {
         for (int i = 1; i <= 10; i++) 
         {

@@ -1,6 +1,6 @@
-package Loops.ForLoops.whileloop;
+package Loops.whileloop;
 // revers the  number by using while loop
-public class revno
+public class ReversNo
 {
     public static void main(String[] args)
     {

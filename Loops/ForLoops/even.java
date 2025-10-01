@@ -1,7 +1,7 @@
 package Loops.ForLoops;
 
 // from 1 to 20 we have to print even number
-public class even
+public class Even
 {
     public static void main(String[] args)
     {

@@ -1,6 +1,6 @@
-package Loops.ForLoops.whileloop;
+package Loops.whileloop;
 // Program to find the sum of digits of a number
-public class fsum
+public class Fsum
 {
     public static void main(String[] args)
     {

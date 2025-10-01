@@ -1,4 +1,4 @@
-package Loops.ForLoops.whileloop.doWhileLoop;
+package Loops.doWhileLoop;
 
 import java.util.Scanner;
 // asking password from user  by using Scanner class

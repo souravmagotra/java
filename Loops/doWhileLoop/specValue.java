@@ -1,4 +1,4 @@
-package Loops.ForLoops.whileloop.doWhileLoop;
+package Loops.doWhileLoop;
 import java.util.Scanner;
 
 // print a specific value  but also store some of other unspecific values!

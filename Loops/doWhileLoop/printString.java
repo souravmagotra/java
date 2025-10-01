@@ -1,4 +1,4 @@
-package Loops.ForLoops.whileloop.doWhileLoop;
+package Loops.doWhileLoop;
 
 public class printString
 {

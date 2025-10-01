@@ -1,8 +1,8 @@
-package Loops.ForLoops.whileloop;
+package Loops.whileloop;
 
 import java.util.Scanner;
 // keep asking the condition I set ;
-public class respose
+public class Respose
 {
     public static void main(String[] args) 
     {

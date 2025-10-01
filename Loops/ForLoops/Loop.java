@@ -1,6 +1,6 @@
-package Loops;
+package Loops.ForLoops;
 // simple loop for undersatnding  for loop
-public class loop {
+public class Loop {
     public static void main(String[] args) {
         for (int n = 1 ;n<=10; n++)
         {

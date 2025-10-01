@@ -1,6 +1,6 @@
-package Loops.ForLoops.whileloop;
+package Loops.whileloop;
 // write counting from 1 to 100 by using while loop
-public class printno
+public class Printno
 {
     public static void main(String[] args) 
     {
